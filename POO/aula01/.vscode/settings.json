@@ -1,0 +1,15 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar"
+    ],
+    "java.jdt.ls.java.home": "C:\\Users\\x395801\\AppData\\Local\\Programs\\Eclipse Adoptium\\jdk-25.0.5.10002-hotspot",
+    "code-runner.executorMap": {
+        "java": "cd $dir && \"C:\\Users\\x395801\\AppData\\Local\\Programs\\Eclipse Adoptium\\jdk-25.0.5.10002-hotspot\\bin\\javac.exe\" $fileName && \"C:\\Users\\x395801\\AppData\\Local\\Programs\\Eclipse Adoptium\\jdk-25.0.5.10002-hotspot\\bin\\java.exe\" $fileNameWithoutExt"
+    },
+    "terminal.integrated.env.windows": {
+        "JAVA_HOME": "C:\\Users\\x395801\\AppData\\Local\\Programs\\Eclipse Adoptium\\jdk-25.0.5.10002-hotspot",
+        "PATH": "C:\\Users\\x395801\\AppData\\Local\\Programs\\Eclipse Adoptium\\jdk-25.0.5.10002-hotspot\\bin;${env:PATH}"
+    }
+}
